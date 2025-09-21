@@ -58,7 +58,7 @@ This extension contributes the following settings:
 
 ## 💬 Feedback & Contribution
 
-Found a bug or have a feature request? Please open an issue on our [GitHub repository](https://github.com/[你的 GitHub 用户名]/salary-tracker/issues).
+Found a bug or have a feature request? Please open an issue on our [GitHub repository](https://github.com/qiliang336/SalaryTracker).
 
 Contributions are always welcome!
 
